@@ -3,10 +3,10 @@
 Summary:	Crypt-UnixCrypt module for perl 
 Name:		perl-%{real_name}
 Version:	1.0
-Release:	8
+Release:	9
 License:	GPL or Artistic
 Group:		Development/Perl
-URL:		https://search.cpan.org/dist/%{real_name}
+URL:		https://metacpan.org/dist/Crypt-UnixCrypt
 Source0:	%{real_name}-%{version}.tar.bz2
 BuildRequires:	make
 BuildRequires:	perl-devel
